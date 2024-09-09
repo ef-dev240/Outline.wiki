@@ -13,9 +13,9 @@
     The app will use the Dart UI and programming language for the front-end. The backend local database will be an SQLite database.
 
 **5. Functionality**
-    - Users will be able to add assignments and events from the main screen. The will open a new menu which asks what type of item the user is adding along with relevant times for the item.
-    - Users can set custom reminders for events and assignments within the respective screen. There can be multiple reminders used in this process.
-    - Users can set a timer within the app to see how many tasks they can complete before the timer is up. 
+    * Users will be able to add assignments and events from the main screen. The will open a new menu which asks what type of item the user is adding along with relevant times for the item.
+* Users can set custom reminders for events and assignments within the respective screen. There can be multiple reminders used in this process.
+* Users can set a timer within the app to see how many tasks they can complete before the timer is up. 
 
 **6. Design**
     The app outline will have a minimal design which includes the home screen, screen for adding items to the list, and a timer screen. This will ensure that users will have a quick and easy way to add tasks without having to click through mutliple screens.
